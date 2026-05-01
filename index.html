@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="uz"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PYTHON PRO - Dasturlashni o'rganing</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script type="module" src="/main.js"></script>
+</head>
+<body class="bg-background text-on-surface font-body-base selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-[#161B28]/60 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-white/10 shadow-2xl shadow-blue-500/5">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+<div class="text-xl font-bold tracking-tighter text-white uppercase font-headline-md">PYTHON PRO</div>
+<div class="hidden md:flex gap-8 items-center font-['Space_Grotesk'] text-sm font-medium tracking-tight">
+<a class="text-slate-400 hover:text-white transition-colors" href="#about">Kurs haqida</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#curriculum">Dastur</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#mentors">Mentorlar</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#reviews">Sharhlar</a>
+</div>
+<button class="hidden md:block bg-primary-container text-on-primary-container px-6 py-2.5 rounded-full font-bold hover:scale-105 active:scale-95 transition-all glow-primary">
+                Ro'yxatdan o'tish
+            </button>
+</nav>
+</header>
+<main class="matrix-bg">
+<!-- Hero Section -->
+<section class="pt-32 pb-20 px-6 max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center min-h-screen">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-container/20 border border-primary/30 text-primary text-label-caps uppercase">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    Yangi Mavsum: Qabul Ochiq
+                </div>
+<h1 class="font-display-xl text-4xl md:text-6xl lg:text-display-xl text-white leading-tight">
+                    Dasturlashni o'rganing, kelajagingizni <span class="text-primary">o'zgartiring</span>
+</h1>
+<p class="text-on-surface-variant text-lg max-w-xl">
+                    Python mastery kursi orqali noldan professional darajagacha chiqing. Modern texnologiyalar, real loyihalar va mentorlik yordamida IT olamiga qadam qo'ying.
+                </p>
+<div class="flex flex-col sm:flex-row flex-wrap gap-4 pt-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform flex items-center justify-center gap-2 glow-primary w-full sm:w-auto">
+                        Kursni boshlash
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border border-outline-variant text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/5 transition-colors w-full sm:w-auto">
+                        Dastur bilan tanishish
+                    </button>
+</div>
+</div>
+<!-- Code Window Mockup -->
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full opacity-30 group-hover:opacity-50 transition-opacity"></div>
+<div class="relative glass-card rounded-2xl overflow-hidden border border-white/20 shadow-2xl">
+<div class="bg-surface-container-highest px-4 py-3 flex items-center gap-2 border-b border-white/10">
+<div class="flex gap-1.5">
+<div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+</div>
+<div class="mx-auto text-xs text-slate-400 font-code-sm">main.py — Python Pro</div>
+</div>
+<div class="p-6 font-code-sm text-code-sm leading-relaxed overflow-x-auto">
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">1</span>
+<span><span class="text-primary">import</span> <span class="text-white">tensorflow</span> <span class="text-primary">as</span> <span class="text-white">tf</span></span>
+</div>
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">2</span>
+<span><span class="text-primary">class</span> <span class="text-[#39FF14]">PythonMaster</span>:</span>
+</div>
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">3</span>
+<span class="pl-4"><span class="text-primary">def</span> <span class="text-[#39FF14]">__init__</span>(self, student_name):</span>
+</div>
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">4</span>
+<span class="pl-8">self.name = student_name</span>
+</div>
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">5</span>
+<span class="pl-8">self.status = <span class="text-[#39FF14]">"Learning"</span></span>
+</div>
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">6</span>
+<span></span>
+</div>
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">7</span>
+<span class="pl-4"><span class="text-primary">def</span> <span class="text-[#39FF14]">evolve</span>(self):</span>
+</div>
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">8</span>
+<span class="pl-8">self.status = <span class="text-[#39FF14]">"PRO"</span></span>
+</div>
+<div class="flex gap-4">
+<span class="text-slate-600 select-none">9</span>
+<span class="pl-8"><span class="text-primary">print</span>(<span class="text-[#39FF14]">f"Welcome to the future!"</span>)</span>
+</div>
+<div class="mt-4 p-3 bg-secondary-container/10 border-l-2 border-secondary-container text-secondary-fixed text-xs">
+                            $ python main.py <br/>
+                            &gt; Welcome to the future! 🚀
+                        </div>
+</div>
+</div>
+<!-- Float elements -->
+<div class="absolute -top-6 right-0 sm:-right-6 glass-card p-4 rounded-xl border-primary/30 animate-bounce">
+<span class="material-symbols-outlined text-primary text-4xl">terminal</span>
+</div>
+</div>
+</section>
+<!-- Social Proof Bar -->
+<section class="border-y border-white/5 bg-surface-container-lowest/50 py-12">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div>
+<div class="text-4xl font-bold text-white mb-1">3,200+</div>
+<div class="text-slate-400 text-sm">Bitirgan o'quvchilar</div>
+</div>
+<div>
+<div class="text-4xl font-bold text-white mb-1">4.9/5</div>
+<div class="text-slate-400 text-sm">Kurs reytingi</div>
+</div>
+<div>
+<div class="text-4xl font-bold text-white mb-1">150+</div>
+<div class="text-slate-400 text-sm">Darslik videolar</div>
+</div>
+<div>
+<div class="text-4xl font-bold text-white mb-1">24/7</div>
+<div class="text-slate-400 text-sm">Mentorlik yordami</div>
+</div>
+</div>
+</section>
+<!-- Countdown Banner -->
+<div class="bg-primary-container/10 border-b border-primary/20 py-4 overflow-hidden whitespace-nowrap">
+<div class="flex gap-12 animate-marquee items-center text-primary font-bold uppercase tracking-widest text-sm">
+<span>Qabul tugashiga: 02 kun : 14 soat : 45 daqiqa</span>
+<span class="text-white">•</span>
+<span>Chegirmali narxlar amal qilmoqda</span>
+<span class="text-white">•</span>
+<span>Qabul tugashiga: 02 kun : 14 soat : 45 daqiqa</span>
+<span class="text-white">•</span>
+<span>Chegirmali narxlar amal qilmoqda</span>
+</div>
+</div>
+<!-- Curriculum Section -->
+<section class="py-32 px-6 max-w-7xl mx-auto" id="curriculum">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-white">Kurs Dasturi</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Har bir bosqich puxta o'ylangan va bozor talablariga moslashtirilgan.</p>
+</div>
+<div id="curriculum-container" class="grid md:grid-cols-1 gap-4 max-w-4xl mx-auto">
+<!-- Accordion Items -->
+<div class="glass-card rounded-2xl overflow-hidden group">
+<button class="w-full p-6 flex justify-between items-center text-left hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-6">
+<span class="text-4xl font-bold text-primary/30">01</span>
+<div>
+<h3 class="font-headline-md text-white">Python Asoslari</h3>
+<p class="text-sm text-slate-400">O'zgaruvchilar, ma'lumot turlari va sikllar</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right hidden sm:block">
+<div class="text-xs text-slate-500 uppercase">24 Dars</div>
+<div class="text-xs font-bold text-white">12 soat</div>
+</div>
+<span class="material-symbols-outlined text-primary">expand_more</span>
+</div>
+</button>
+</div>
+<div class="glass-card rounded-2xl overflow-hidden group">
+<button class="w-full p-6 flex justify-between items-center text-left hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-6">
+<span class="text-4xl font-bold text-primary/30">02</span>
+<div>
+<h3 class="font-headline-md text-white">Ma'lumotlar Tuzilmasi</h3>
+<p class="text-sm text-slate-400">List, Tuple, Set, Dictionary va Algoritmlar</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right hidden sm:block">
+<div class="text-xs text-slate-500 uppercase">18 Dars</div>
+<div class="text-xs font-bold text-white">8 soat</div>
+</div>
+<span class="material-symbols-outlined text-primary">expand_more</span>
+</div>
+</button>
+</div>
+<div class="glass-card rounded-2xl overflow-hidden group border-primary/30">
+<button class="w-full p-6 flex justify-between items-center text-left bg-primary/5">
+<div class="flex items-center gap-6">
+<span class="text-4xl font-bold text-primary">03</span>
+<div>
+<h3 class="font-headline-md text-white">OOP &amp; Modular Programlash</h3>
+<p class="text-sm text-slate-400">Klasslar, obyektlar va arxitektura</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right hidden sm:block">
+<div class="text-xs text-slate-500 uppercase">32 Dars</div>
+<div class="text-xs font-bold text-white">16 soat</div>
+</div>
+<span class="material-symbols-outlined text-primary">expand_less</span>
+</div>
+</button>
+<div class="p-8 bg-surface-container-lowest border-t border-white/5 space-y-4">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Klasslar va merosxo'rlik (Inheritance)</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Polimorfizm va Inkapsulyatsiya</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Real loyiha: Mini-CRM tizimi yaratish</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Instructor Section -->
+<section class="py-32 px-6 bg-surface-container-lowest/30" id="mentors">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -inset-2 bg-gradient-to-tr from-primary to-secondary-fixed rounded-2xl opacity-20 blur-xl"></div>
+<img alt="Lead Mentor" class="relative rounded-2xl border border-white/10 w-full aspect-square object-cover shadow-2xl" data-alt="A professional male IT instructor with a confident smile, wearing a dark stylish polo shirt. He is standing in a high-tech modern office studio with soft blue neon backlighting and professional bokeh background. The image has a cinematic aesthetic, representing technical expertise and approachability in the professional programming world." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALAD6fVzCYLq6XGofiZkzOq2oAB47PS55PyHRX8DT-Pp4cd4yetp5upPJypqWao9Jjc9Jr-P_ElZjLpFR77vJSXaTRGt4hzhEwk8tAx2WKJ2NMwF49KzZfuQAD6o-s4ZXpTUxPADAsnFMMU_R4sZJODaxs52CqZCnjnKbjfKczrjj7wTRR0T5Hb19lOCoZcWkgeY4Vtc3x4l_vVmAUPrZwPC7dpxyw8AJWk0RwnwNVtKebwjH7E0e6G5vqsppjYOrC8MLYDQVJ7Il1"/>
+<div class="absolute -bottom-6 right-0 sm:-right-6 glass-card p-4 sm:p-6 rounded-2xl border-primary/40 w-[90%] sm:w-auto">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-[#161B28] flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-primary">terminal</span>
+</div>
+<div>
+<div class="text-white font-bold">Aziz Azizov</div>
+<div class="text-slate-400 text-xs">Senior Python Architect</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 text-center">
+<div class="bg-white/5 rounded-lg p-2">
+<div class="text-primary font-bold">1.2k+</div>
+<div class="text-[10px] uppercase text-slate-500">Commits</div>
+</div>
+<div class="bg-white/5 rounded-lg p-2">
+<div class="text-primary font-bold">45</div>
+<div class="text-[10px] uppercase text-slate-500">Repos</div>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-8">
+<h2 class="font-headline-lg text-headline-lg text-white">Mentoringiz haqida</h2>
+<p class="text-on-surface-variant text-lg">
+                        10 yildan ortiq tajribaga ega bo'lgan mutaxassis. Google va Amazon kabi kompaniyalar darajasidagi texnologiyalar bilan ishlagan.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center mt-1">
+<span class="material-symbols-outlined text-primary text-sm">verified</span>
+</div>
+<div>
+<span class="text-white font-bold">Professional Tajriba</span>
+<p class="text-slate-400 text-sm">Enterprise darajadagi Backend tizimlarni qurishda yetakchi.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center mt-1">
+<span class="material-symbols-outlined text-primary text-sm">group</span>
+</div>
+<div>
+<span class="text-white font-bold">3,000+ Bitiruvchilar</span>
+<p class="text-slate-400 text-sm">Hozirda bitiruvchilarimiz Google, EPAM va mahalliy TOP banklarda ishlaydi.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-32 px-6 max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-white">O'zingizga mos tarifni tanlang</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Starter -->
+<div class="glass-card p-8 rounded-2xl flex flex-col">
+<div class="mb-8">
+<h3 class="text-white font-bold text-xl mb-2">Self-Study</h3>
+<div class="text-3xl font-bold text-white">499 000 <span class="text-sm font-normal text-slate-500">so'm</span></div>
+</div>
+<ul class="space-y-4 mb-12 flex-grow">
+<li class="flex items-center gap-3 text-slate-400 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Barcha video darslar
+                        </li>
+<li class="flex items-center gap-3 text-slate-400 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Kod namunalari
+                        </li>
+<li class="flex items-center gap-3 text-slate-400 text-sm">
+<span class="material-symbols-outlined text-red-500 text-lg">close</span>
+                            Mentor yordami
+                        </li>
+</ul>
+<button class="w-full py-4 border border-outline-variant text-white font-bold rounded-xl hover:bg-white/5 transition-colors">Tanlash</button>
+</div>
+<!-- Popular -->
+<div class="glass-card p-8 rounded-2xl flex flex-col relative border-blue-500 shadow-[0_0_40px_rgba(59,130,246,0.2)]">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Eng mashhur</div>
+<div class="mb-8">
+<h3 class="text-white font-bold text-xl mb-2">Pro Mentorship</h3>
+<div class="text-3xl font-bold text-white">899 000 <span class="text-sm font-normal text-slate-500">so'm</span></div>
+</div>
+<ul class="space-y-4 mb-12 flex-grow">
+<li class="flex items-center gap-3 text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Barcha video darslar
+                        </li>
+<li class="flex items-center gap-3 text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Haftalik live-zoom darslar
+                        </li>
+<li class="flex items-center gap-3 text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Yopiq Telegram guruh
+                        </li>
+<li class="flex items-center gap-3 text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Homework review
+                        </li>
+</ul>
+<button class="w-full py-4 bg-primary text-on-primary font-bold rounded-xl hover:scale-105 transition-transform glow-primary">Hoziroq boshlang</button>
+</div>
+<!-- Ultimate -->
+<div class="glass-card p-8 rounded-2xl flex flex-col">
+<div class="mb-8">
+<h3 class="text-white font-bold text-xl mb-2">Enterprise</h3>
+<div class="text-3xl font-bold text-white">1 999 000 <span class="text-sm font-normal text-slate-500">so'm</span></div>
+</div>
+<ul class="space-y-4 mb-12 flex-grow">
+<li class="flex items-center gap-3 text-slate-400 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Individual mentorlik
+                        </li>
+<li class="flex items-center gap-3 text-slate-400 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Ishga joylashish yordami
+                        </li>
+<li class="flex items-center gap-3 text-slate-400 text-sm">
+<span class="material-symbols-outlined text-green-500 text-lg">check</span>
+                            Portfolio audit
+                        </li>
+</ul>
+<button class="w-full py-4 border border-outline-variant text-white font-bold rounded-xl hover:bg-white/5 transition-colors">Bog'lanish</button>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-32 px-6 bg-surface-container-low/50 overflow-hidden" id="reviews">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">O'quvchilar Fikri</h2>
+<p class="text-slate-400">Minglab insonlar allaqachon biz bilan o'z hayotini o'zgartirdi.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-primary/30 flex items-center justify-center text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 overflow-x-auto pb-12 snap-x hide-scrollbar">
+<div class="min-w-[300px] md:min-w-[400px] glass-card p-8 rounded-2xl snap-start">
+<div class="flex gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+</div>
+<p class="text-white text-lg italic mb-8">"Kurs juda mukammal ishlangan. Hech qanday dasturlash tajribasiz boshlagan edim, hozirda real loyihalar yaratyapman."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-800"></div>
+<div>
+<div class="text-white font-bold">Sardor Alimov</div>
+<div class="text-slate-500 text-xs">Fullstack Developer, EPAM</div>
+</div>
+</div>
+</div>
+<div class="min-w-[300px] md:min-w-[400px] glass-card p-8 rounded-2xl snap-start">
+<div class="flex gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+</div>
+<p class="text-white text-lg italic mb-8">"Mentorlik tizimi eng zo'r tarafi. Har qanday savolimga bir necha daqiqada javob olaman. Tavsiya qilaman!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-800"></div>
+<div>
+<div class="text-white font-bold">Malika Rasulova</div>
+<div class="text-slate-500 text-xs">Data Analyst, UzTelecom</div>
+</div>
+</div>
+</div>
+<div class="min-w-[300px] md:min-w-[400px] glass-card p-8 rounded-2xl snap-start">
+<div class="flex gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+</div>
+<p class="text-white text-lg italic mb-8">"Loyiha asosida o'rgatilishini judayam yoqtirdim. Nazariya bilan birga amaliyot ham yetarli."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-800"></div>
+<div>
+<div class="text-white font-bold">Jasur Turdiqulov</div>
+<div class="text-slate-500 text-xs">Python Backend, Payme</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0B0F1A] w-full py-20 border-t border-white/5 font-['Space_Grotesk'] text-slate-400 text-sm">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-lg font-black text-white">PYTHON PRO UZBEK</div>
+<div class="flex gap-4 sm:gap-8 flex-wrap justify-center">
+<a class="hover:text-blue-400 underline decoration-blue-500/50 transition-colors" href="#">Telegram</a>
+<a class="hover:text-blue-400 underline decoration-blue-500/50 transition-colors" href="#">YouTube</a>
+<a class="hover:text-blue-400 underline decoration-blue-500/50 transition-colors" href="#">Instagram</a>
+<a class="hover:text-blue-400 underline decoration-blue-500/50 transition-colors" href="#">LinkedIn</a>
+</div>
+<div class="text-center md:text-right">
+                © 2024 Python Pro Uzbek. Barcha huquqlar himoyalangan.
+            </div>
+</div>
+</footer>
+<!-- Sticky CTA Mobile & Floating Action -->
+<div class="fixed bottom-0 left-0 w-full z-40 md:hidden bg-[#0B0F1A]/80 backdrop-blur-lg border-t border-blue-500/30 px-4 py-4 flex gap-4 items-center">
+<div class="flex-grow">
+<div class="text-[10px] uppercase font-bold text-slate-500">Hozirgi narx:</div>
+<div class="text-white font-bold">899 000 so'm</div>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-xl font-bold text-sm glow-primary">Hoziroq boshlang</button>
+</div>
+<!-- BottomNavBar Mobile -->
+<div class="md:hidden fixed bottom-0 w-full z-50 border-t border-blue-500/30 bg-[#0B0F1A]/80 backdrop-blur-lg flex justify-around items-center px-4 py-3 hidden">
+<div class="flex flex-col items-center justify-center text-blue-400 bg-blue-500/10 rounded-lg p-2">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill">home</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase font-bold">Asosiy</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 p-2">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase font-bold">Kurs</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 p-2">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase font-bold">Savollar</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 p-2">
+<span class="material-symbols-outlined" data-icon="login">login</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase font-bold">Kirish</span>
+</div>
+</div>
+</body></html>
